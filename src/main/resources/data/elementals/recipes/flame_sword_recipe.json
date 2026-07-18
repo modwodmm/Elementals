@@ -1,0 +1,24 @@
+{
+  "type": "crafting_shaped",
+
+  "pattern": [
+    " B ",
+    " B ",
+    " S "
+  ],
+
+  "key": {
+    "B": {
+      "item": "minecraft:blaze_rod"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+
+  "result": {
+    "count": 1,
+    "item": "elementals:flame_sword"
+  }
+
+}
